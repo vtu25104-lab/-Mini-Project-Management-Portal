@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Project Task Manager</title>
+  <link rel="stylesheet" href="./src/styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div>
+      <p class="eyebrow">Project Dashboard</p>
+      <h1>Task Manager</h1>
+    </div>
+
+    <nav class="nav-actions">
+      <a href="#/" class="nav-link" data-link="dashboard">Dashboard</a>
+      <a href="#/add" class="nav-link primary-link" data-link="add">Add Task</a>
+      <button id="themeToggle" class="theme-btn" type="button" aria-label="Toggle dark mode">🌙</button>
+    </nav>
+  </header>
+
+  <main id="app" class="app-container"></main>
+
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>
